@@ -1,0 +1,37 @@
+{
+  "Appetizer": [
+    { "menuID": 1,  "itemName": "Garlic Bread",    "description": "Toasted bread with garlic butter",           "price": 85.00,  "category": "Appetizer",   "available": true  },
+    { "menuID": 2,  "itemName": "Crispy Calamari", "description": "Deep-fried squid rings with dipping sauce",  "price": 150.00, "category": "Appetizer",   "available": true  },
+    { "menuID": 3,  "itemName": "Caesar Salad",    "description": "Romaine lettuce, croutons, Caesar dressing", "price": 120.00, "category": "Appetizer",   "available": true  },
+    { "menuID": 4,  "itemName": "Chicken Wings",   "description": "6 pcs spicy buffalo wings",                  "price": 180.00, "category": "Appetizer",   "available": true  },
+    { "menuID": 5,  "itemName": "Nachos Supreme",  "description": "Tortilla chips with cheese and jalapenos",   "price": 135.00, "category": "Appetizer",   "available": false }
+  ],
+  "Main Course": [
+    { "menuID": 11, "itemName": "Grilled Pork Belly", "description": "Slow-grilled liempo with Java rice",      "price": 250.00, "category": "Main Course", "available": true  },
+    { "menuID": 12, "itemName": "Chicken Inasal",     "description": "Bacolod-style grilled chicken",           "price": 220.00, "category": "Main Course", "available": true  },
+    { "menuID": 13, "itemName": "Beef Sinigang",      "description": "Tamarind soup with tender beef",          "price": 280.00, "category": "Main Course", "available": true  },
+    { "menuID": 14, "itemName": "Kare-Kare",          "description": "Oxtail stew in peanut sauce",             "price": 300.00, "category": "Main Course", "available": true  },
+    { "menuID": 15, "itemName": "Pork Adobo",         "description": "Classic Filipino adobo with rice",        "price": 200.00, "category": "Main Course", "available": true  }
+  ],
+  "Pizza": [
+    { "menuID": 21, "itemName": "Margherita",   "description": "Tomato sauce, mozzarella, fresh basil",    "price": 280.00, "category": "Pizza", "available": true },
+    { "menuID": 22, "itemName": "Pepperoni",    "description": "Classic pepperoni with mozzarella",        "price": 310.00, "category": "Pizza", "available": true },
+    { "menuID": 23, "itemName": "BBQ Chicken",  "description": "Chicken, BBQ sauce, red onions",           "price": 320.00, "category": "Pizza", "available": true },
+    { "menuID": 24, "itemName": "Hawaiian",     "description": "Ham and pineapple on tomato base",         "price": 300.00, "category": "Pizza", "available": true },
+    { "menuID": 25, "itemName": "Four Cheese",  "description": "Mozzarella, cheddar, parmesan, gouda",     "price": 350.00, "category": "Pizza", "available": true }
+  ],
+  "Beverage": [
+    { "menuID": 31, "itemName": "Iced Tea",      "description": "Freshly brewed, sweetened",     "price": 55.00, "category": "Beverage", "available": true },
+    { "menuID": 32, "itemName": "Mango Shake",   "description": "Fresh mango blended with milk", "price": 80.00, "category": "Beverage", "available": true },
+    { "menuID": 33, "itemName": "Soda (can)",    "description": "Pepsi / Coke / Sprite",         "price": 45.00, "category": "Beverage", "available": true },
+    { "menuID": 34, "itemName": "Bottled Water", "description": "500mL mineral water",           "price": 35.00, "category": "Beverage", "available": true },
+    { "menuID": 35, "itemName": "Hot Coffee",    "description": "Brewed arabica coffee",         "price": 70.00, "category": "Beverage", "available": true }
+  ],
+  "Dessert": [
+    { "menuID": 41, "itemName": "Halo-Halo",      "description": "Filipino shaved ice dessert",            "price": 110.00, "category": "Dessert", "available": true },
+    { "menuID": 42, "itemName": "Leche Flan",     "description": "Classic caramel custard",                "price": 90.00,  "category": "Dessert", "available": true },
+    { "menuID": 43, "itemName": "Chocolate Lava", "description": "Warm chocolate cake with molten center", "price": 130.00, "category": "Dessert", "available": true },
+    { "menuID": 44, "itemName": "Ice Cream",      "description": "2 scoops, choice of flavor",             "price": 75.00,  "category": "Dessert", "available": true },
+    { "menuID": 45, "itemName": "Buko Pandan",    "description": "Young coconut gelatin salad",            "price": 80.00,  "category": "Dessert", "available": true }
+  ]
+}

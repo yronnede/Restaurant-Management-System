@@ -1,0 +1,26 @@
+[
+  {
+    "username": "admin",
+    "password": "admin123",
+    "role": "ADMIN",
+    "firstname": "Mangkoy",
+    "lastname": "Owner",
+    "age": 35
+  },
+  {
+    "username": "juan",
+    "password": "juan123",
+    "role": "CUSTOMER",
+    "firstname": "Juan",
+    "lastname": "dela Cruz",
+    "age": 28
+  },
+  {
+    "username": "maria",
+    "password": "pass123",
+    "role": "CUSTOMER",
+    "firstname": "Maria",
+    "lastname": "Reyes",
+    "age": 22
+  }
+]
